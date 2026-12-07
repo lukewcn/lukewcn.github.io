@@ -1,0 +1,72 @@
+/* Shared layout for the directory, BestRAR and WordTree. */
+:root {
+  color-scheme: light;
+  --accent: #0673d0;
+  --link: #005cab;
+  --selection: #e4f0ff;
+}
+
+.app-wordtree {
+  --accent: #38783c;
+  --link: #286332;
+  --selection: #eaf2df;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: #f7f7f7;
+  color: #424242;
+  font-family: "Segoe UI", "Lucida Grande", Helvetica, "Microsoft YaHei", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--selection); color: #253b2c; }
+a { color: var(--link); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+img { max-width: 100%; height: auto; }
+h1, h2, p, ul { margin: 0; }
+h1, h2 { color: #212121; line-height: 1.5; }
+.blog { max-width: 1170px; min-height: 100vh; margin: 0 auto; background: #fff; }
+.content { max-width: 770px; margin: 0 auto; padding: 80px 20px 10px; }
+.site-branding { text-align: center; margin-bottom: 20px; }
+.site-title { font-size: 14px; font-weight: 700; letter-spacing: .1em; }
+.site-title a { display: inline-block; background: var(--accent); color: #fff; padding: 0 10px; line-height: 30px; text-decoration: none; }
+.site-description { margin-top: 10px; font-size: 18px; line-height: 1.6; color: #555; }
+.article-title { padding: 30px 0 24px; text-align: center; font-size: 24px; }
+.entry { overflow-wrap: anywhere; }
+.entry p, .entry ul { margin-bottom: 16px; }
+.entry h1 { text-align: center; font-size: 28px; }
+.entry h2 { margin: 28px 0 12px; font-size: 20px; }
+.entry ul { padding-left: 24px; }
+.entry li + li { margin-top: 8px; }
+.updated { color: #666; font-size: 14px; }
+.tagline, .home-support { text-align: center; }
+.app-icon { display: block; width: 160px; height: 160px; margin: 24px auto; border-radius: 30px; }
+.app-preview { display: block; margin: 24px auto; }
+.site-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 16px; margin: 32px 0 24px; }
+.site-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.site-links a[aria-current="page"] { color: #424242; text-decoration: none; }
+.directory-heading { margin-bottom: 32px; text-align: center; }
+.directory-heading h1 { font-size: 32px; margin-bottom: 12px; }
+.directory-heading p, .directory-footer { color: #666; }
+.app-summary { border-top: 1px solid #e0e0e0; padding: 32px 0; }
+.app-summary:first-child { border-top: 0; }
+.app-summary h2 { font-size: 24px; margin-bottom: 12px; }
+.app-summary h2 a { text-decoration: none; }
+.app-summary h2 a:hover { text-decoration: underline; }
+.app-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 12px; }
+.app-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.directory-footer { border-top: 1px solid #e0e0e0; padding: 24px 0; font-size: 14px; }
+
+@media (max-width: 768px) {
+  .content { padding-top: 20px; }
+}
+@media (max-width: 480px) {
+  .content { padding-inline: 18px; }
+  .site-links { column-gap: 14px; }
+  .directory-heading { margin-top: 16px; }
+}
